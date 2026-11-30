@@ -356,6 +356,21 @@ section.querySelector(".grid").innerHTML=certificates.map(([file,en,ar])=>`
 </a>
 <h3 data-en="${en}" data-ar="${ar}">${en}</h3>
 </div>
+
+<div class="card">
+<a href="satellite-imagery.png" target="_blank" rel="noopener">
+<img src="satellite-imagery.png" class="certificate" alt="Satellite Imagery Processing">
+</a>
+<h3 data-en="Satellite Imagery Processing, Classification and Analysis Using ArcGIS Pro"
+data-ar="معالجة وتصنيف وتحليل المرئيات الفضائية باستخدام ArcGIS Pro">
+Satellite Imagery Processing, Classification and Analysis Using ArcGIS Pro
+</h3>
+<p data-en="Tamkin Alhadaf | 15 Training Hours | May 2026"
+data-ar="مركز تمكين الهدف | 15 ساعة تدريبية | مايو 2026">
+Tamkin Alhadaf | 15 Training Hours | May 2026
+</p>
+</div>
+
 `).join("");
 
 document.querySelector("nav div").insertAdjacentHTML("beforeend",'<a href="#certifications" data-en="Certifications" data-ar="الشهادات">Certifications</a>');
