@@ -335,5 +335,31 @@ document.getElementById('lang').textContent=arabic?'English':'العربية';
 }
 </script>
 
+<script>
+const certificates = [
+["sce[1].png","Saudi Council of Engineers","الهيئة السعودية للمهندسين"],
+["deep-learning[1].png","Deep Learning","التعلم العميق"],
+["esri-imagery[1].png","Esri Imagery","المرئيات الفضائية"],
+["geoai[1].png","GeoAI","الذكاء الاصطناعي الجغرافي"],
+["gis-basics[1].png","GIS Fundamentals","أساسيات نظم المعلومات الجغرافية"],
+["spatial-analysis[1].png","Spatial Analysis","التحليل المكاني"],
+["power-bi[1].png","Power BI","تحليل البيانات"]
+];
+
+const section = [...document.querySelectorAll("section")].find(s=>s.textContent.includes("05 — Certifications"));
+
+section.id="certifications";
+section.querySelector(".grid").innerHTML=certificates.map(([file,en,ar])=>`
+<div class="card">
+<a href="${file}" target="_blank" rel="noopener">
+<img src="${file}" alt="${en}" style="width:100%;height:190px;object-fit:contain;background:white;border-radius:8px;margin-bottom:15px">
+</a>
+<h3 data-en="${en}" data-ar="${ar}">${en}</h3>
+</div>
+`).join("");
+
+document.querySelector("nav div").insertAdjacentHTML("beforeend",'<a href="#certifications" data-en="Certifications" data-ar="الشهادات">Certifications</a>');
+</script>
+
 </body>
 </html>
